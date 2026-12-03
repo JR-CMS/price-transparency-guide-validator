@@ -101,7 +101,7 @@ Example usages:
 # basic usage, printing output directly and using the default in-network-rates schema with the version specified in the file
 cms-mrf-validator validate my-data.json
 # output will be written to a file. validate using specific version of allowed-amounts schema
-cms-mrf-validator validate my-data.json --schema-version v1.0.0 -o results.txt -t allowed-amounts
+cms-mrf-validator validate my-data.json --schema-version v2.0.0 -o results.txt -t allowed-amounts
 ```
 
 Further details:
@@ -167,7 +167,7 @@ Running the command from the root of the project:
 #### Running a valid file:
 
 ```bash
-cms-mrf-validator validate test-files/in-network-rates-fee-for-service-sample.json --schema-version v1.0.0
+cms-mrf-validator validate test-files/in-network-rates-fee-for-service-sample.json --schema-version v2.0.0
 ```
 
 Output:
@@ -179,7 +179,7 @@ Input JSON is valid.
 #### Running an invalid file:
 
 ```bash
-cms-mrf-validator validate test-files/allowed-amounts-error.json --schema-version v1.0.0 -t allowed-amounts
+cms-mrf-validator validate test-files/allowed-amounts-error.json --schema-version v2.0.0 -t allowed-amounts
 ```
 
 Output:
